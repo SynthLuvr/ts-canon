@@ -27,7 +27,7 @@
   "type": "module",
   "license": "MIT",
   "private": false,
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.23.0",
   "engines": {
     "node": ">=24"
   },
@@ -54,18 +54,18 @@
   },
   "dependencies": {
     "@ast-grep/cli": "^0.51.3",
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "convert-to-arrow": "^1.2.0",
     "jscpd": "^5.4.3",
     "npm-run-all2": "^9.1.0",
-    "oxlint": "^1.94.0",
-    "oxlint-tsgolint": "^7.0.2008"
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "^7.0.2009"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
     "ts-canon": "link:.",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
