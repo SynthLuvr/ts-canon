@@ -52,7 +52,7 @@ jobs:
       # registry-url tells npm which registry to publish to; the actual
       # authentication is the OIDC exchange (id-token: write above) checked
       # against the npm trusted-publisher config. No NPM_TOKEN is needed.
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "26"
           # npm trusted-publishing guidance: never cache in release builds.
