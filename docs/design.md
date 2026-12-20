@@ -2,7 +2,7 @@
 
 ## 1. Problem
 
-The identical dev toolchain is copy-pasted across ~10 in-org repos, and
+The identical dev toolchain is copy-pasted across \~10 in-org repos, and
 the copies have already diverged — fixes landed in *some* copies and
 were lost in others. Verified drift as of today:
 
@@ -18,10 +18,10 @@ Version skew across the same repos: node `==24` vs `==26`, pnpm `9.5` →
 `11.22`, ast-grep `0.40.5` → `0.45.2`, TypeScript `5.6.3` → `7.0.2`,
 oxlint-tsgolint `0.23` → `7.0.2001`, biome `1.9.4` → `2.5.10`.
 
-Duplicated material: `scripts/pandoc-md.mts` (~86–92 lines × 8 repos),
-`scripts/peer-deps.mts` (~45–65 lines × 8), `scripts/oxlint.mts` (54
+Duplicated material: `scripts/pandoc-md.mts` (\~86–92 lines × 8 repos),
+`scripts/peer-deps.mts` (\~45–65 lines × 8), `scripts/oxlint.mts` (54
 lines, 1 repo), 4 ast-grep rule files (11 rule ids) × 10 repos, a
-~15-line `format:*`/`lint:*` script block per repo, and a 14-package
+\~15-line `format:*`/`lint:*` script block per repo, and a 14-package
 devDependency set. Roughly 1,080 lines of scripts alone, before rules
 and configs.
 
@@ -210,7 +210,7 @@ versions until they trust the range.
 | 7 | Waves 1–4 | one PR per repo; track in a checklist issue |
 | 8 | Ongoing | single “update toolchain” PR across repos per tool bump (Renovate or workflow) |
 
-**Payoff:** ~1,080 lines of duplicated scripts, 11 ast-grep rules × 10
-repos, ~15-line script blocks, and a 14-package devDependency set
+**Payoff:** \~1,080 lines of duplicated scripts, 11 ast-grep rules × 10
+repos, \~15-line script blocks, and a 14-package devDependency set
 collapse into one dependency; every future toolchain fix lands exactly
 once.
